@@ -1,0 +1,116 @@
+# =========================
+# Laravel
+# =========================
+
+/vendor
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+
+bootstrap/cache/*.php
+
+# Keep folders
+!/storage/logs/.gitignore
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/.gitignore
+
+# =========================
+# Environment Files
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Composer
+# =========================
+
+composer.phar
+
+# =========================
+# NPM
+# =========================
+
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# =========================
+# IDEs
+# =========================
+
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# PHPUnit
+# =========================
+
+.phpunit.result.cache
+
+# =========================
+# Coverage Reports
+# =========================
+
+coverage/
+coverage.xml
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# Temporary Files
+# =========================
+
+*.tmp
+*.temp
+
+# =========================
+# Elasticsearch
+# =========================
+
+.elasticsearch
+docker-data/
+esdata/
+
+# =========================
+# Docker
+# =========================
+
+docker-compose.override.yml
+
+# =========================
+# Cache
+# =========================
+
+.cache
+
+# =========================
+# Misc
+# =========================
+
+*.bak
+*.swp
